@@ -32,6 +32,7 @@ This data helps analyze sales performance and understand monthly sales trends.
 
 Businesses have large amounts of sales data. It can be difficult to understand sales trends, compare monthly performance, and predict future sales by analyzing data manually.
 
+
 2. Goal of the Project
 
 To develop a sales analysis and prediction project that:
@@ -44,6 +45,7 @@ To develop a sales analysis and prediction project that:
 - Predicts monthly sales using Linear Regression.
 - Compares actual sales with predicted sales.
 - Evaluates model performance using different metrics.
+
 
 3. Walkthrough of Key Analysis
 
@@ -58,6 +60,7 @@ To develop a sales analysis and prediction project that:
 - Sales Distribution: Studies how sales values are distributed.
 - Linear Regression Model: Uses a Machine Learning model to predict monthly sales.
 - Actual vs Predicted Sales: Compares actual sales with predicted sales.
+
 
 4. Model Performance & Insights
 
@@ -87,7 +90,5 @@ The project includes data analysis, sales trend visualizations, category-wise an
 - sales_forecasting.ipynb
 - train.csv
 
-
-
-Sakshi KalekThis project demonstrates practical knowledge of Python, Data Analysis, Data Visualization, Feature Engineering, and Machine Learning.
+This project demonstrates practical knowledge of Python, Data Analysis, Data Visualization, Feature Engineering, and Machine Learning.
 
